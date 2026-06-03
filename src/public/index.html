@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PulseVideo</title>
+    <link rel="stylesheet" href="/assets/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1><span class="brand-pulse">Pulse</span><span class="brand-video">Video</span></h1>
+      <a class="button secondary" href="/admin">Admin</a>
+    </header>
+
+    <main class="container">
+      <p class="tagline">Self-hosted video capture and public feed playback.</p>
+      <p><a class="button" href="/feed">View the feed</a></p>
+
+      <section class="panel">
+        <h2>Pair the Pulse app</h2>
+        <p>Scan this QR code or open the configure link:</p>
+        <img id="pair-qr" alt="Pulse app pairing QR code" />
+        <p><a id="pair-link" href="#"></a></p>
+      </section>
+    </main>
+
+    <script type="module" src="/assets/index.js"></script>
+  </body>
+</html>

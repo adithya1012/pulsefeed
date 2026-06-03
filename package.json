@@ -1,0 +1,29 @@
+{
+  "name": "pulsefeed",
+  "version": "1.0.0",
+  "description": "Public pulse video dashboard.",
+  "scripts": {
+    "test": "node --test",
+    "start": "node src/server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/adithya1012/pulsefeed.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/adithya1012/pulsefeed/issues"
+  },
+  "homepage": "https://github.com/adithya1012/pulsefeed#readme",
+  "dependencies": {
+    "@fastify/cookie": "^11.0.2",
+    "@fastify/static": "^9.1.3",
+    "@mieweb/pulsevault": "^0.0.2",
+    "dotenv": "^17.4.2",
+    "fastify": "^5.8.5",
+    "qrcode": "^1.5.4"
+  }
+}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PulseVideo Admin</title>
+    <link rel="stylesheet" href="/assets/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <p><a href="/">← Back to welcome page</a></p>
+      <h1>Admin</h1>
+
+      <section id="login-panel" class="panel">
+        <h2>Login</h2>
+        <form id="login-form">
+          <label>
+            Username
+            <input name="username" required />
+          </label>
+          <label>
+            Password
+            <input name="password" type="password" required />
+          </label>
+          <button class="button" type="submit">Sign in</button>
+        </form>
+        <p id="login-error" class="error"></p>
+      </section>
+
+      <section id="summary-panel" class="panel hidden">
+        <h2>Details</h2>
+        <p>Total videos: <strong id="total-videos">0</strong></p>
+        <p>Total storage: <strong id="total-storage">0 B</strong></p>
+
+        <h3>Recent uploads</h3>
+        <ul id="recent-uploads"></ul>
+
+        <h3>Reported issues</h3>
+        <p>Coming soon — to be implemented.</p>
+
+        <button id="logout-button" class="button secondary" type="button">Logout</button>
+      </section>
+    </main>
+
+    <script type="module" src="/assets/admin.js"></script>
+  </body>
+</html>
