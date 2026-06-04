@@ -7,16 +7,19 @@ export type VideoRecord = {
   readyAt: string | null;
 };
 
+// INTERNAL_BACKEND_URL is used for server-to-server fetches (e.g. http://backend:4000 inside Docker).
+// BACKEND_PUBLIC_URL is the browser-facing origin, read at Node.js runtime — NOT a NEXT_PUBLIC_ var
+// so Docker / the server can change it without rebuilding the image.
 function getInternalBackendUrl(): string {
-  return process.env.INTERNAL_BACKEND_URL ?? process.env.NEXT_PUBLIC_BACKEND_URL ?? "http://localhost:4000";
+  return process.env.INTERNAL_BACKEND_URL ?? process.env.BACKEND_PUBLIC_URL ?? "http://localhost:4000";
 }
 
 export function getPublicBackendUrl(): string {
-  return process.env.NEXT_PUBLIC_BACKEND_URL ?? "http://localhost:4000";
+  return process.env.BACKEND_PUBLIC_URL ?? "http://localhost:4000";
 }
 
 export function getPublicSiteUrl(): string {
-  return process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+  return process.env.SITE_PUBLIC_URL ?? "http://localhost:3000";
 }
 
 export async function getVideos(): Promise<VideoRecord[]> {

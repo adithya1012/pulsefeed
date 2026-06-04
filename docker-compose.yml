@@ -35,8 +35,10 @@ services:
       context: .
       dockerfile: apps/frontend/Dockerfile
     environment:
-      NEXT_PUBLIC_SITE_URL: ${NEXT_PUBLIC_SITE_URL:-http://localhost:3000}
-      NEXT_PUBLIC_BACKEND_URL: ${NEXT_PUBLIC_BACKEND_URL:-http://localhost:4000}
+      # SITE_PUBLIC_URL and BACKEND_PUBLIC_URL are read at Node.js runtime, NOT baked at build time.
+      # Set them to the publicly reachable URLs when deploying (e.g. https://pulse.os.mieweb.org).
+      SITE_PUBLIC_URL: ${SITE_PUBLIC_URL:-http://localhost:3000}
+      BACKEND_PUBLIC_URL: ${BACKEND_PUBLIC_URL:-http://localhost:4000}
       INTERNAL_BACKEND_URL: ${INTERNAL_BACKEND_URL:-http://backend:4000}
     depends_on:
       - backend
